@@ -1,0 +1,11 @@
+Model,Primary_ROC_Rank,CompleteCase_ROC_Rank,Rank_Change
+Logistic,1,1,0
+AdaBoost,2,3,1
+Stacked,3,2,-1
+SVM,4,4,0
+RandomForest,5,6,1
+NaiveBayes,6,5,-1
+XGBoost,7,7,0
+NeuralNet,8,8,0
+DecisionTree,9,9,0
+kNN,10,10,0

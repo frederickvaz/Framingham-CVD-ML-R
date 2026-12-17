@@ -1,0 +1,14 @@
+variable,class,unique_values,missing_n,missing_pct
+GLUCOSE,integer,148,397,8.95
+BPMEDS,integer,2,61,1.38
+TOTCHOL,integer,250,52,1.17
+CIGPDAY,integer,34,32,0.72
+BMI,numeric,1393,19,0.43
+HEARTRTE,integer,73,1,0.02
+SEX,integer,2,0,0
+AGE,integer,39,0,0
+SYSBP,numeric,237,0,0
+DIABP,numeric,149,0,0
+CURSMOKE,integer,2,0,0
+DIABETES,integer,2,0,0
+PREVHYP,integer,2,0,0

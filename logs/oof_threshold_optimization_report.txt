@@ -1,0 +1,52 @@
+OOF-DERIVED THRESHOLD OPTIMIZATION REPORT
+=========================================
+
+Threshold derivation dataset:
+ Training OOF predictions only
+
+Threshold derivation N: 3104
+Independent test N: 1330
+
+OOF-derived thresholds:
+# A tibble: 10 × 4
+   Model        Fixed_Threshold Youden_Threshold
+   <chr>                  <dbl>            <dbl>
+ 1 Logistic                 0.5            0.535
+ 2 RandomForest             0.5            0.397
+ 3 DecisionTree             0.5            0.612
+ 4 XGBoost                  0.5            0.350
+ 5 SVM                      0.5            0.409
+ 6 NeuralNet                0.5            0.420
+ 7 kNN                      0.5            0.5  
+ 8 AdaBoost                 0.5            0.387
+ 9 NaiveBayes               0.5            0.370
+10 Stacked                  0.5            0.242
+# ℹ 1 more variable: F1_Threshold <dbl>
+
+Stacked model independent-test performance:
+# A tibble: 3 × 14
+  Method     Threshold    TP    TN    FP    FN
+  <chr>          <dbl> <int> <int> <int> <int>
+1 Fixed 0.50     0.5      78   921    62   269
+2 Youden         0.242   245   649   334   102
+3 Maximum F1     0.291   221   725   258   126
+# ℹ 8 more variables: Accuracy <dbl>,
+#   Sensitivity <dbl>, Specificity <dbl>,
+#   PPV <dbl>, NPV <dbl>, F1 <dbl>, MCC <dbl>,
+#   Balanced_Accuracy <dbl>
+
+Logistic model independent-test performance:
+# A tibble: 3 × 10
+  `Threshold strategy` Threshold Sensitivity
+  <chr>                    <dbl>       <dbl>
+1 Fixed 0.50               0.5         0.706
+2 Youden                   0.535       0.651
+3 Maximum F1               0.535       0.651
+# ℹ 7 more variables: Specificity <dbl>,
+#   PPV <dbl>, NPV <dbl>, Accuracy <dbl>,
+#   F1 <dbl>, MCC <dbl>,
+#   `Balanced accuracy` <dbl>
+
+IMPORTANT:
+The independent test set was not used to select  Youden or maximum-F1 thresholds.
+Thresholds were derived exclusively from leakage-free  training OOF predictions and then applied unchanged  to the independent test cohort.

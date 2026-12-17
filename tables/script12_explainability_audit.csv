@@ -1,0 +1,3 @@
+Model,Test_N,Predictors,Baseline_Log_Odds,Baseline_Probability,SHAP_Scale,Reference
+Logistic regression,1330,13,-0.21740154317959526,0.4458626727495815,CVD log-odds,Original training cohort after imputation
+XGBoost,1330,13,-3.9682467468082905e-4,0.4999007938326317,CVD log-odds,Native XGBoost tree reference

@@ -1,0 +1,129 @@
+BASELINE COHORT AND MISSINGNESS AUDIT
+=====================================
+
+Analytical baseline definition:
+ PERIOD == 1
+
+Baseline cohort checks:
+# A tibble: 5 × 2
+  metric                              value
+  <chr>                               <int>
+1 Baseline records                     4434
+2 Unique RANDID values                 4434
+3 Duplicate RANDID values at baseline     0
+4 Baseline CVD = 0                     3277
+5 Baseline CVD = 1                     1157
+
+Baseline CVD distribution:
+  CVD    n percent
+1   0 3277   73.91
+2   1 1157   26.09
+
+Original predictor missingness:
+# A tibble: 13 × 5
+   variable class   unique_values missing_n
+   <chr>    <chr>           <int>     <int>
+ 1 GLUCOSE  integer           148       397
+ 2 BPMEDS   integer             2        61
+ 3 TOTCHOL  integer           250        52
+ 4 CIGPDAY  integer            34        32
+ 5 BMI      numeric          1393        19
+ 6 HEARTRTE integer            73         1
+ 7 SEX      integer             2         0
+ 8 AGE      integer            39         0
+ 9 SYSBP    numeric           237         0
+10 DIABP    numeric           149         0
+11 CURSMOKE integer             2         0
+12 DIABETES integer             2         0
+13 PREVHYP  integer             2         0
+# ℹ 1 more variable: missing_pct <dbl>
+
+HDL / LDL missingness:
+# A tibble: 2 × 5
+  variable class   unique_values missing_n
+  <chr>    <chr>           <int>     <int>
+1 HDLC     integer             0      4434
+2 LDLC     integer             0      4434
+# ℹ 1 more variable: missing_pct <dbl>
+
+Continuous predictor summary:
+# A tibble: 10 × 11
+   variable     n missing_n missing_pct   mean
+   <chr>    <int>     <int>       <dbl>  <dbl>
+ 1 AGE       4434         0        0     49.9 
+ 2 TOTCHOL   4382        52        1.17 237.  
+ 3 SYSBP     4434         0        0    133.  
+ 4 DIABP     4434         0        0     83.1 
+ 5 BMI       4415        19        0.43  25.8 
+ 6 HEARTRTE  4433         1        0.02  75.9 
+ 7 GLUCOSE   4037       397        8.95  82.2 
+ 8 CIGPDAY   4402        32        0.72   8.97
+ 9 HDLC         0      4434      100    NaN   
+10 LDLC         0      4434      100    NaN   
+# ℹ 6 more variables: sd <dbl>, median <dbl>,
+#   q1 <dbl>, q3 <dbl>, min <dbl>, max <dbl>
+
+Categorical predictor coding:
+   variable level    n percent
+1       SEX     1 1944   43.84
+2       SEX     2 2490   56.16
+3  CURSMOKE     0 2253   50.81
+4  CURSMOKE     1 2181   49.19
+5  DIABETES     0 4313   97.27
+6  DIABETES     1  121    2.73
+7    BPMEDS     0 4229   95.38
+8    BPMEDS     1  144    3.25
+9    BPMEDS    NA   61    1.38
+10  PREVHYP     0 3004   67.75
+11  PREVHYP     1 1430   32.25
+
+Plausibility screen:
+# A tibble: 10 × 6
+   variable lower_limit upper_limit below_lower_n
+   <chr>          <dbl>       <dbl>         <int>
+ 1 AGE               18         100             0
+ 2 TOTCHOL           50         700             0
+ 3 HDLC               5         200             0
+ 4 LDLC               5         500             0
+ 5 SYSBP             60         300             0
+ 6 DIABP             30         180             0
+ 7 BMI               10          80             0
+ 8 HEARTRTE          25         220             0
+ 9 GLUCOSE           30         600             0
+10 CIGPDAY            0         100             0
+# ℹ 2 more variables: above_upper_n <int>,
+#   total_flagged_n <int>
+
+Variables with >=20% missingness:
+# A tibble: 2 × 4
+  variable missing_n missing_pct
+  <chr>        <int>       <dbl>
+1 HDLC          4434         100
+2 LDLC          4434         100
+# ℹ 1 more variable: missingness_category <chr>
+
+Original predictor missingness by CVD:
+# A tibble: 26 × 5
+   variable   CVD n_group missing_n missing_pct
+   <chr>    <int>   <int>     <int>       <dbl>
+ 1 AGE          0    3277         0        0   
+ 2 AGE          1    1157         0        0   
+ 3 SEX          0    3277         0        0   
+ 4 SEX          1    1157         0        0   
+ 5 TOTCHOL      0    3277        41        1.25
+ 6 TOTCHOL      1    1157        11        0.95
+ 7 SYSBP        0    3277         0        0   
+ 8 SYSBP        1    1157         0        0   
+ 9 DIABP        0    3277         0        0   
+10 DIABP        1    1157         0        0   
+# ℹ 16 more rows
+# ℹ Use `print(n = ...)` to see more rows
+
+Complete-case availability:
+# A tibble: 4 × 2
+  metric                                      value
+  <chr>                                       <dbl>
+1 Total baseline participants                4434  
+2 Complete cases for original predictors + … 3927  
+3 Participants with >=1 missing original pr…  507  
+4 Complete-case percentage                     88.6

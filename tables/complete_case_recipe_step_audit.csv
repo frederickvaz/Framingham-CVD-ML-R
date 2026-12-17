@@ -1,0 +1,4 @@
+Recipe,Step
+Complete-case unscaled,step_smotenc
+Complete-case scaled,step_smotenc
+Complete-case scaled,step_normalize

@@ -1,0 +1,11 @@
+Metric,Value
+Complete-case training participants before SMOTENC,2739
+Training observations after SMOTENC - unscaled,4040
+Training observations after SMOTENC - scaled,4040
+Complete-case independent test participants,1188
+Test observations after unscaled preprocessing,1188
+Test observations after scaled preprocessing,1188
+Missing predictors in processed unscaled training,0
+Missing predictors in processed unscaled test,0
+Missing predictors in processed scaled training,0
+Missing predictors in processed scaled test,0

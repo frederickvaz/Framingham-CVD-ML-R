@@ -1,0 +1,11 @@
+Metric,Value
+Original full-training participants,3104
+Training observations after SMOTENC - unscaled,4588
+Training observations after SMOTENC - scaled,4588
+Independent test participants,1330
+Test observations after unscaled preprocessing,1330
+Test observations after scaled preprocessing,1330
+Missing predictors in processed unscaled training,0
+Missing predictors in processed unscaled test,0
+Missing predictors in processed scaled training,0
+Missing predictors in processed scaled test,0

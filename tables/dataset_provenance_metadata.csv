@@ -1,0 +1,7 @@
+field,value
+Dataset title,Framingham Heart Study
+Source platform,Kaggle
+Dataset URL,https://www.kaggle.com/datasets/shreyjain601/framingham-heart-study
+Dataset file used,Framingham Dataset.csv
+Original access date,2026-06-15
+Purpose of audit,"Peer-review revision: assess dataset provenance, participant structure, repeated observations, outcome structure and potential leakage risk."

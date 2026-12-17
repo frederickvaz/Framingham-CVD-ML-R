@@ -1,0 +1,4 @@
+Dataset,No,Yes,Total,CVD_Prevalence_pct
+Original full training,2294,810,3104,26.1
+Training after SMOTENC,2294,2294,4588,50
+Independent test,983,347,1330,26.09

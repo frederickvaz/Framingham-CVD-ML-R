@@ -1,0 +1,6 @@
+metric,value
+Baseline records,4434
+Unique RANDID values,4434
+Duplicate RANDID values at baseline,0
+Baseline CVD = 0,3277
+Baseline CVD = 1,1157

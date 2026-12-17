@@ -1,0 +1,18 @@
+variable,role,type,primary_analysis
+RANDID,Participant identifier,Identifier,Retained for traceability; excluded from model predictors
+AGE,Predictor,Continuous,Included
+SEX,Predictor,Categorical,Included
+TOTCHOL,Predictor,Continuous,Included
+SYSBP,Predictor,Continuous,Included
+DIABP,Predictor,Continuous,Included
+BMI,Predictor,Continuous,Included
+HEARTRTE,Predictor,Continuous,Included
+GLUCOSE,Predictor,Continuous,Included
+CIGPDAY,Predictor,Continuous,Included
+CURSMOKE,Predictor,Categorical,Included
+DIABETES,Predictor,Categorical,Included
+BPMEDS,Predictor,Categorical,Included
+PREVHYP,Predictor,Categorical,Included
+CVD,Outcome,Binary,Included
+HDLC,Candidate predictor,Continuous,Excluded: 100% missing at Period-1 baseline
+LDLC,Candidate predictor,Continuous,Excluded: 100% missing at Period-1 baseline

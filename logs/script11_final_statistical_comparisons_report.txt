@@ -1,0 +1,109 @@
+SCRIPT 11: FINAL STATISTICAL COMPARISONS
+========================================
+
+Independent test audit:
+# A tibble: 6 × 2
+  Metric                         Value
+  <chr>                          <dbl>
+1 Independent test participants 1330  
+2 Unique RANDID values          1330  
+3 CVD No                         983  
+4 CVD Yes                        347  
+5 CVD prevalence (%)              26.1
+6 Models evaluated                10  
+
+ROC-AUC and 95% CI:
+# A tibble: 10 × 4
+   Model       ROC_AUC AUC_95CI_Lower AUC_95CI_Upper
+   <chr>         <dbl>          <dbl>          <dbl>
+ 1 Logistic      0.759          0.730          0.788
+ 2 AdaBoost      0.752          0.723          0.780
+ 3 Stacked       0.750          0.721          0.779
+ 4 SVM           0.742          0.713          0.771
+ 5 RandomFore…   0.730          0.700          0.759
+ 6 NaiveBayes    0.729          0.699          0.759
+ 7 XGBoost       0.728          0.698          0.757
+ 8 NeuralNet     0.726          0.696          0.756
+ 9 DecisionTr…   0.678          0.648          0.708
+10 kNN           0.662          0.630          0.693
+
+Logistic vs Stacked paired DeLong:
+# A tibble: 1 × 8
+  Model_1  Model_2 AUC_Model_1 AUC_Model_2
+  <chr>    <chr>         <dbl>       <dbl>
+1 Logistic Stacked       0.759       0.750
+# ℹ 4 more variables:
+#   AUC_Difference_Model1_minus_Model2 <dbl>,
+#   DeLong_Z <dbl>, P_Value <dbl>,
+#   Significant_0_05 <lgl>
+
+Logistic vs all other models:
+# A tibble: 9 × 10
+  Reference_Model Comparison_Model Logistic_AUC
+  <chr>           <chr>                   <dbl>
+1 Logistic        DecisionTree            0.759
+2 Logistic        kNN                     0.759
+3 Logistic        NaiveBayes              0.759
+4 Logistic        NeuralNet               0.759
+5 Logistic        RandomForest            0.759
+6 Logistic        XGBoost                 0.759
+7 Logistic        Stacked                 0.759
+8 Logistic        SVM                     0.759
+9 Logistic        AdaBoost                0.759
+# ℹ 7 more variables: Comparison_AUC <dbl>,
+#   AUC_Difference_Logistic_minus_Comparison <dbl>,
+#   DeLong_Z <dbl>, P_Value <dbl>,
+#   P_Value_Holm <dbl>,
+#   Significant_Unadjusted_0_05 <lgl>,
+#   Significant_Holm_0_05 <lgl>
+
+Classification metrics with 95% CI at threshold 0.50:
+# A tibble: 10 × 28
+   Model  Threshold    TP    TN    FP    FN Accuracy
+   <chr>      <dbl> <dbl> <dbl> <dbl> <dbl>    <dbl>
+ 1 Logis…       0.5   245   688   295   102    0.702
+ 2 Rando…       0.5   171   799   184   176    0.729
+ 3 Decis…       0.5   244   589   394   103    0.626
+ 4 XGBoo…       0.5   174   778   205   173    0.716
+ 5 SVM          0.5   235   694   289   112    0.698
+ 6 Neura…       0.5   235   667   316   112    0.678
+ 7 kNN          0.5   203   638   345   144    0.632
+ 8 AdaBo…       0.5   213   732   251   134    0.711
+ 9 Naive…       0.5   192   743   240   155    0.703
+10 Stack…       0.5    78   921    62   269    0.751
+# ℹ 21 more variables: Accuracy_95CI_Lower <dbl>,
+#   Accuracy_95CI_Upper <dbl>, Sensitivity <dbl>,
+#   Sensitivity_95CI_Lower <dbl>,
+#   Sensitivity_95CI_Upper <dbl>,
+#   Specificity <dbl>,
+#   Specificity_95CI_Lower <dbl>,
+#   Specificity_95CI_Upper <dbl>, PPV <dbl>, …
+
+Principal-model summary:
+# A tibble: 2 × 31
+  Model    ROC_AUC AUC_95CI_Lower AUC_95CI_Upper
+  <chr>      <dbl>          <dbl>          <dbl>
+1 Logistic   0.759          0.730          0.788
+2 Stacked    0.750          0.721          0.779
+# ℹ 27 more variables: Threshold <dbl>, TP <dbl>,
+#   TN <dbl>, FP <dbl>, FN <dbl>, Accuracy <dbl>,
+#   Accuracy_95CI_Lower <dbl>,
+#   Accuracy_95CI_Upper <dbl>, Sensitivity <dbl>,
+#   Sensitivity_95CI_Lower <dbl>,
+#   Sensitivity_95CI_Upper <dbl>,
+#   Specificity <dbl>, …
+
+Statistical summary:
+# A tibble: 10 × 2
+   Metric                                      Value
+   <chr>                                       <chr>
+ 1 Independent test N                          1330 
+ 2 Independent test CVD events                 347  
+ 3 Logistic ROC-AUC                            0.75…
+ 4 Stacked ROC-AUC                             0.75…
+ 5 Logistic minus Stacked AUC                  0.00…
+ 6 Paired DeLong P value: Logistic vs Stacked  0.00…
+ 7 Logistic vs Stacked statistically signific… Yes  
+ 8 Logistic-vs-other comparisons significant … 8    
+ 9 Fixed classification threshold              0.50 
+10 Bootstrap repetitions for F1/MCC CI         2000 

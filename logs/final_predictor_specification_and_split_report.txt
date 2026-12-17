@@ -1,0 +1,63 @@
+FINAL PREDICTOR SPECIFICATION AND TRAIN/TEST SPLIT
+==================================================
+
+Analytical cohort:
+ Period-1 baseline only; one record per RANDID.
+
+Predictors included:
+AGE, SEX, TOTCHOL, SYSBP, DIABP, BMI, HEARTRTE, GLUCOSE, CIGPDAY, CURSMOKE, DIABETES, BPMEDS, PREVHYP 
+
+HDLC and LDLC:
+Excluded from the primary analysis because they were 100% missing at Period-1 baseline.
+
+Pre-split cohort:
+# A tibble: 4 × 2
+  metric              value
+  <chr>               <dbl>
+1 Total participants 4434  
+2 CVD = No           3277  
+3 CVD = Yes          1157  
+4 CVD prevalence (%)   26.1
+
+Train/test split:
+# A tibble: 3 × 5
+  Dataset      N CVD_No CVD_Yes CVD_Prevalence_pct
+  <chr>    <int>  <int>   <int>              <dbl>
+1 Overall   4434   3277    1157               26.1
+2 Training  3104   2294     810               26.1
+3 Testing   1330    983     347               26.1
+
+Participant overlap between training and test sets:
+[1] 0
+
+Missingness before imputation:
+# A tibble: 13 × 5
+   variable train_missing_n train_missing_pct
+   <chr>              <int>             <dbl>
+ 1 AGE                    0              0   
+ 2 SEX                    0              0   
+ 3 TOTCHOL               38              1.22
+ 4 SYSBP                  0              0   
+ 5 DIABP                  0              0   
+ 6 BMI                   14              0.45
+ 7 HEARTRTE               1              0.03
+ 8 GLUCOSE              285              9.18
+ 9 CIGPDAY               26              0.84
+10 CURSMOKE               0              0   
+11 DIABETES               0              0   
+12 BPMEDS                41              1.32
+13 PREVHYP                0              0   
+# ℹ 2 more variables: test_missing_n <int>,
+#   test_missing_pct <dbl>
+
+Complete-case availability:
+# A tibble: 2 × 4
+  Dataset      N Complete_cases Complete_case_pct
+  <chr>    <int>          <int>             <dbl>
+1 Training  3104           2739              88.2
+2 Testing   1330           1188              89.3
+
+Random seed: 123
+Training proportion: 70%
+Testing proportion: 30%
+Stratification variable: CVD

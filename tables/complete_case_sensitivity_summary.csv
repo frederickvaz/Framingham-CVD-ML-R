@@ -1,0 +1,13 @@
+Metric,Value
+Original training N,3104
+Complete-case training N,2739
+Training retained %,88.24
+Original independent test N,1330
+Complete-case independent test N,1188
+Test retained %,89.32
+Complete-case training CVD prevalence %,26.25
+Complete-case test CVD prevalence %,26.94
+Maximum absolute ROC-AUC change across models,0.020270089285714277
+Logistic ROC-AUC change,-0.0039020737327188915
+Stacked ROC-AUC change,3.204205069123889e-4
+Stacked Brier-score change,0.003127784802839234

@@ -1,0 +1,38 @@
+PUBLICATION FIGURE GENERATION REPORT
+====================================
+
+Figures generated exclusively from finalized analytical  outputs from Scripts 07 and 08.
+
+No model fitting was performed.
+No threshold optimization was performed.
+No recalibration was performed.
+No deployed Shiny application files were modified.
+
+Figure format: JPEG
+Resolution: 300 dpi
+JPEG quality: 100
+Colour figures: YES
+
+Figure manifest:
+# A tibble: 5 × 4
+  Location        Figure    Filename         Purpose
+  <chr>           <chr>     <chr>            <chr>  
+1 Main manuscript Figure 2  Figure_2_ROC_al… Indepe…
+2 Main manuscript Figure 3  Figure_3_Calibr… Indepe…
+3 Supplementary   Figure S1 Supplementary_F… Indepe…
+4 Supplementary   Figure S2 Supplementary_F… Indepe…
+5 Supplementary   Figure S3 Supplementary_F… Classi…
+
+Selected-model calibration summary:
+# A tibble: 3 × 8
+  Model    Brier_Score Calibration_Intercept
+  <fct>          <dbl>                 <dbl>
+1 Logistic       0.198                -1.00 
+2 Stacked        0.164                 0.04 
+3 AdaBoost       0.186                -0.788
+# ℹ 5 more variables:
+#   Calibration_Intercept_CI_Lower <dbl>,
+#   Calibration_Intercept_CI_Upper <dbl>,
+#   Calibration_Slope <dbl>,
+#   Calibration_Slope_CI_Lower <dbl>,
+#   Calibration_Slope_CI_Upper <dbl>

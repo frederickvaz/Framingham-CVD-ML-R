@@ -1,0 +1,104 @@
+COMPLETE-CASE SENSITIVITY ANALYSIS REPORT
+=========================================
+
+Original training N: 3104
+Complete-case training N: 2739
+Original independent test N: 1330
+Complete-case independent test N: 1188
+
+Methodological principle:
+- Original frozen train/test allocation preserved.
+- Original 5-fold membership preserved by RANDID.
+- Complete cases selected using the 13 final predictors.
+- No predictor imputation performed.
+- SMOTENC applied only to analysis/training data.
+- Same nine base-model specifications as Scripts 05/06.
+- Complete-case stacking meta-learner trained from complete-case OOF probabilities only.
+- Independent test set not used for fitting or threshold selection.
+
+Retention:
+# A tibble: 2 × 6
+  Dataset       Original_N CompleteCase_N Excluded_N
+  <chr>              <int>          <int>      <int>
+1 Training            3104           2739        365
+2 Independent …       1330           1188        142
+# ℹ 2 more variables: Retained_pct <dbl>,
+#   Excluded_pct <dbl>
+
+Outcome distribution:
+# A tibble: 2 × 5
+  Dataset          No   Yes     N CVD_Prevalence_pct
+  <chr>         <int> <int> <int>              <dbl>
+1 Training com…  2020   719  2739               26.2
+2 Independent …   868   320  1188               26.9
+
+Complete-case fold summary:
+# A tibble: 5 × 5
+   Fold Assessment_N CVD_No CVD_Yes
+  <int>        <int>  <int>   <int>
+1     1          541    400     141
+2     2          556    411     145
+3     3          556    410     146
+4     4          545    401     144
+5     5          541    398     143
+# ℹ 1 more variable: CVD_Prevalence_pct <dbl>
+
+Complete-case OOF AUC:
+# A tibble: 9 × 4
+  Model        OOF_AUC CI_Lower CI_Upper
+  <chr>          <dbl>    <dbl>    <dbl>
+1 Logistic       0.735    0.715    0.756
+2 NaiveBayes     0.722    0.701    0.743
+3 AdaBoost       0.713    0.691    0.734
+4 RandomForest   0.701    0.680    0.722
+5 NeuralNet      0.693    0.671    0.714
+6 XGBoost        0.692    0.670    0.714
+7 SVM            0.690    0.668    0.712
+8 DecisionTree   0.664    0.642    0.687
+9 kNN            0.633    0.611    0.656
+
+Complete-case independent test performance:
+# A tibble: 10 × 19
+   Model   ROC_AUC ROC_AUC_CI_Lower ROC_AUC_CI_Upper
+   <chr>     <dbl>            <dbl>            <dbl>
+ 1 Logist…   0.755            0.725            0.785
+ 2 Stacked   0.750            0.720            0.781
+ 3 AdaBoo…   0.737            0.707            0.768
+ 4 SVM       0.734            0.703            0.765
+ 5 NaiveB…   0.729            0.698            0.760
+ 6 Random…   0.727            0.696            0.759
+ 7 XGBoost   0.725            0.693            0.757
+ 8 Neural…   0.714            0.682            0.746
+ 9 Decisi…   0.698            0.666            0.731
+10 kNN       0.660            0.627            0.692
+# ℹ 15 more variables: PR_AUC <dbl>, Brier <dbl>,
+#   Threshold <dbl>, TP <int>, TN <int>, FP <int>,
+#   FN <int>, Accuracy <dbl>, Sensitivity <dbl>,
+#   Specificity <dbl>, PPV <dbl>, NPV <dbl>,
+#   F1 <dbl>, MCC <lgl>, Balanced_Accuracy <dbl>
+
+Primary vs complete-case comparison:
+# A tibble: 10 × 13
+   Model        Primary_ROC_AUC Primary_PR_AUC
+   <chr>                  <dbl>          <dbl>
+ 1 Logistic               0.759          0.512
+ 2 AdaBoost               0.752          0.484
+ 3 Stacked                0.75           0.501
+ 4 SVM                    0.742          0.454
+ 5 RandomForest           0.73           0.44 
+ 6 NaiveBayes             0.729          0.46 
+ 7 XGBoost                0.728          0.448
+ 8 NeuralNet              0.726          0.446
+ 9 DecisionTree           0.678          0.382
+10 kNN                    0.662          0.37 
+# ℹ 10 more variables: Primary_Brier <dbl>,
+#   CompleteCase_ROC_AUC <dbl>,
+#   CompleteCase_PR_AUC <dbl>,
+#   CompleteCase_Brier <dbl>, Delta_ROC_AUC <dbl>,
+#   Delta_PR_AUC <dbl>, Delta_Brier <dbl>,
+#   Abs_Delta_ROC_AUC <dbl>,
+#   Abs_Delta_PR_AUC <dbl>, Abs_Delta_Brier <dbl>
+
+IMPORTANT:
+Primary revision artifacts were not overwritten.
+Existing deployed Shiny application was not modified.

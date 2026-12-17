@@ -1,0 +1,11 @@
+Predictor,Label,Colour_Code,Factor_Level
+SEX,Sex,1,Male
+SEX,Sex,2,Female
+CURSMOKE,Current smoking,1,No
+CURSMOKE,Current smoking,2,Yes
+DIABETES,Diabetes,1,No
+DIABETES,Diabetes,2,Yes
+BPMEDS,BP medication,1,No
+BPMEDS,BP medication,2,Yes
+PREVHYP,Previous hypertension,1,No
+PREVHYP,Previous hypertension,2,Yes

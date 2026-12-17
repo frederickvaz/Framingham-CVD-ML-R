@@ -1,0 +1,101 @@
+INDEPENDENT TEST-SET EVALUATION REPORT
+======================================
+
+Independent test N: 1330
+CVD cases: 347
+CVD non-cases: 983
+CVD prevalence: 26.09%
+
+Primary classification threshold: 0.50
+
+Complete model evaluation:
+# A tibble: 10 × 25
+   Model        ROC_AUC ROC_AUC_CI_Lower
+   <chr>          <dbl>            <dbl>
+ 1 Logistic       0.759            0.730
+ 2 AdaBoost       0.752            0.723
+ 3 Stacked        0.750            0.721
+ 4 SVM            0.742            0.713
+ 5 RandomForest   0.730            0.700
+ 6 NaiveBayes     0.729            0.699
+ 7 XGBoost        0.728            0.698
+ 8 NeuralNet      0.726            0.696
+ 9 DecisionTree   0.678            0.648
+10 kNN            0.662            0.630
+# ℹ 22 more variables: ROC_AUC_CI_Upper <dbl>,
+#   PR_AUC <dbl>, Brier_Score <dbl>,
+#   Threshold <dbl>, TP <int>, TN <int>,
+#   FP <int>, FN <int>, Accuracy <dbl>,
+#   Sensitivity <dbl>, Specificity <dbl>,
+#   PPV <dbl>, NPV <dbl>, F1 <dbl>, MCC <dbl>,
+#   Balanced_Accuracy <dbl>, …
+
+Publication performance table:
+# A tibble: 10 × 14
+   Model  `ROC-AUC` `95% CI lower` `95% CI upper`
+   <chr>      <dbl>          <dbl>          <dbl>
+ 1 Logis…     0.759          0.73           0.788
+ 2 AdaBo…     0.752          0.723          0.78 
+ 3 Stack…     0.75           0.721          0.779
+ 4 SVM        0.742          0.713          0.771
+ 5 Rando…     0.73           0.7            0.759
+ 6 Naive…     0.729          0.699          0.759
+ 7 XGBoo…     0.728          0.698          0.757
+ 8 Neura…     0.726          0.696          0.756
+ 9 Decis…     0.678          0.648          0.708
+10 kNN        0.662          0.63           0.693
+# ℹ 10 more variables: `PR-AUC` <dbl>,
+#   Accuracy <dbl>, Sensitivity <dbl>,
+#   Specificity <dbl>, PPV <dbl>, NPV <dbl>,
+#   F1 <dbl>, MCC <dbl>,
+#   `Balanced accuracy` <dbl>,
+#   `Brier score` <dbl>
+
+Calibration summary:
+# A tibble: 10 × 8
+   Model        Brier_Score Calibration_Intercept
+   <chr>              <dbl>                 <dbl>
+ 1 Logistic           0.198                -1.00 
+ 2 AdaBoost           0.186                -0.788
+ 3 Stacked            0.164                 0.04 
+ 4 SVM                0.197                -0.934
+ 5 RandomForest       0.181                -0.534
+ 6 NaiveBayes         0.214                -0.946
+ 7 XGBoost            0.185                -0.599
+ 8 NeuralNet          0.207                -0.972
+ 9 DecisionTree       0.222                -1.01 
+10 kNN                0.254                -1.20 
+# ℹ 5 more variables:
+#   Calibration_Intercept_CI_Lower <dbl>,
+#   Calibration_Intercept_CI_Upper <dbl>,
+#   Calibration_Slope <dbl>,
+#   Calibration_Slope_CI_Lower <dbl>,
+#   Calibration_Slope_CI_Upper <dbl>
+
+Confusion counts at threshold 0.50:
+# A tibble: 10 × 6
+   Model        Threshold    TP    TN    FP    FN
+   <chr>            <dbl> <int> <int> <int> <int>
+ 1 Logistic           0.5   245   688   295   102
+ 2 AdaBoost           0.5   213   732   251   134
+ 3 Stacked            0.5    78   921    62   269
+ 4 SVM                0.5   235   694   289   112
+ 5 RandomForest       0.5   171   799   184   176
+ 6 NaiveBayes         0.5   192   743   240   155
+ 7 XGBoost            0.5   174   778   205   173
+ 8 NeuralNet          0.5   235   667   316   112
+ 9 DecisionTree       0.5   244   589   394   103
+10 kNN                0.5   203   638   345   144
+
+DeLong comparison: Logistic vs Stacked
+# A tibble: 1 × 6
+  Comparison          Logistic_AUC Stacked_AUC
+  <chr>                      <dbl>       <dbl>
+1 Logistic vs Stacked        0.759       0.750
+# ℹ 3 more variables: AUC_Difference <dbl>,
+#   Test_Statistic <dbl>, p_value <dbl>
+
+IMPORTANT:
+No threshold was optimized using the independent test set.
+Threshold optimization will use training OOF predictions  in Script 08.
+Calibration statistics reported here are evaluations only;  no recalibration was performed.

@@ -1,0 +1,3 @@
+Dataset,Original_N,Complete_Case_N,Excluded_N,Excluded_pct,Retained_pct
+Training,3104,2739,365,11.76,88.24
+Independent test,1330,1188,142,10.68,89.32

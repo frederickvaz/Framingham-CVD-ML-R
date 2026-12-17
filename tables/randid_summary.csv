@@ -1,0 +1,6 @@
+metric,value
+Total rows,11627
+Unique RANDID values,4434
+Rows beyond first occurrence of RANDID,7193
+Participants with >1 record,3987
+Maximum records for one RANDID,3

@@ -1,0 +1,11 @@
+Model,Colour
+Logistic,#0072B2
+AdaBoost,#D55E00
+Stacked,#009E73
+SVM,#CC79A7
+RandomForest,#E69F00
+NaiveBayes,#56B4E9
+XGBoost,#7B3294
+NeuralNet,#1B9E77
+DecisionTree,#A6761D
+kNN,#666666

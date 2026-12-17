@@ -1,0 +1,6 @@
+Location,Figure,Filename,Purpose
+Main manuscript,Figure 2,Figure_2_ROC_all_models.jpg,Independent test-set ROC curves for nine base models and stacked ensemble
+Main manuscript,Figure 3,Figure_3_Calibration_selected_models.jpg,"Independent test-set calibration for Logistic Regression, Stacked Ensemble and AdaBoost"
+Supplementary,Figure S1,Supplementary_Figure_S1_Precision_Recall_all_models.jpg,Independent test-set precision-recall curves for all ten models
+Supplementary,Figure S2,Supplementary_Figure_S2_Calibration_all_models.jpg,Independent test-set calibration plots for all ten models
+Supplementary,Figure S3,Supplementary_Figure_S3_Stacked_threshold_comparison.jpg,Classification performance of stacked ensemble at fixed and OOF-derived locked thresholds

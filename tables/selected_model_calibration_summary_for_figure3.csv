@@ -1,0 +1,4 @@
+Model,Brier_Score,Calibration_Intercept,Calibration_Intercept_CI_Lower,Calibration_Intercept_CI_Upper,Calibration_Slope,Calibration_Slope_CI_Lower,Calibration_Slope_CI_Upper
+Logistic,0.198,-1.005,-1.138,-0.871,1,0.85,1.15
+Stacked,0.164,0.04,-0.092,0.173,1.033,0.877,1.189
+AdaBoost,0.186,-0.788,-0.923,-0.652,0.885,0.751,1.018

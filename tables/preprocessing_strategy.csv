@@ -1,0 +1,9 @@
+Component,Primary_strategy,Where_parameters_are_learned
+Continuous missing values,Median imputation,Analysis fold only; full training set for final model
+Categorical missing values,Mode imputation,Analysis fold only; full training set for final model
+Class imbalance,SMOTENC; target minority/majority ratio = 1; 5 neighbours,Analysis fold only; never assessment or test
+Scaling,Mean-zero / SD-one normalization for scale-sensitive algorithms,Analysis fold only; full training set for final model
+Cross-validation,Fixed stratified 5-fold CV,Training set only
+Meta-learner input,Out-of-fold probabilities from nine base models,Training set only
+Independent test evaluation,Frozen 30% participant-level test set,Used only after modelling choices are finalized
+Threshold optimization,To be derived from training OOF probabilities,Training set only

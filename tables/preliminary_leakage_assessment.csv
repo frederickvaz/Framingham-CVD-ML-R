@@ -1,0 +1,4 @@
+question,finding
+Does RANDID exist?,Yes
+Are multiple records present for some RANDID values?,Yes
+Would a row-level random train/test split potentially place records from the same participant in both sets?,Potentially yes - participant-level split should be considered

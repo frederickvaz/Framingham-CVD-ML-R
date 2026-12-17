@@ -1,0 +1,104 @@
+PREPROCESSING AND RESAMPLING FRAMEWORK
+======================================
+
+Frozen training sample: 3104
+Frozen test sample: 1330
+Train/test RANDID overlap: 0
+
+Cross-validation:
+ Fixed stratified 5-fold CV using training participants only.
+
+Assessment-fold summary:
+# A tibble: 5 × 5
+   fold assessment_n CVD_No CVD_Yes
+  <int>        <int>  <int>   <int>
+1     1          621    459     162
+2     2          620    458     162
+3     3          621    459     162
+4     4          621    459     162
+5     5          621    459     162
+# ℹ 1 more variable: CVD_Prevalence_pct <dbl>
+
+Analysis/assessment summary:
+# A tibble: 5 × 9
+   fold analysis_n analysis_CVD_No analysis_CVD_Yes
+  <int>      <int>           <int>            <int>
+1     1       2483            1835              648
+2     2       2484            1836              648
+3     3       2483            1835              648
+4     4       2483            1835              648
+5     5       2483            1835              648
+# ℹ 5 more variables:
+#   analysis_prevalence_pct <dbl>,
+#   assessment_n <int>, assessment_CVD_No <int>,
+#   assessment_CVD_Yes <int>,
+#   assessment_prevalence_pct <dbl>
+
+OOF coverage check:
+# A tibble: 5 × 2
+  metric                                      value
+  <chr>                                       <int>
+1 Training participants                        3104
+2 Total assessment appearances                 3104
+3 Unique assessment participants               3104
+4 Participants appearing >1 time in assessme…     0
+5 Participants never appearing in assessment      0
+
+Participant leakage check:
+# A tibble: 5 × 4
+   fold analysis_n assessment_n
+  <int>      <int>        <int>
+1     1       2483          621
+2     2       2484          620
+3     3       2483          621
+4     4       2483          621
+5     5       2483          621
+# ℹ 1 more variable: participant_overlap_n <int>
+
+Preprocessing strategy:
+# A tibble: 8 × 3
+  Component Primary_strategy Where_parameters_are…¹
+  <chr>     <chr>            <chr>                 
+1 Continuo… Median imputati… Analysis fold only; f…
+2 Categori… Mode imputation  Analysis fold only; f…
+3 Class im… SMOTENC; target… Analysis fold only; n…
+4 Scaling   Mean-zero / SD-… Analysis fold only; f…
+5 Cross-va… Fixed stratifie… Training set only     
+6 Meta-lea… Out-of-fold pro… Training set only     
+7 Independ… Frozen 30% part… Used only after model…
+8 Threshol… To be derived f… Training set only     
+# ℹ abbreviated name:
+#   ¹​Where_parameters_are_learned
+
+Algorithm-specific preprocessing:
+# A tibble: 9 × 5
+  Model     Imputation SMOTENC Normalization Reason
+  <chr>     <chr>      <chr>   <chr>         <chr> 
+1 Logistic… Yes        Yes     No            Scali…
+2 Random F… Yes        Yes     No            Tree-…
+3 Decision… Yes        Yes     No            Tree-…
+4 XGBoost   Yes        Yes     No            Tree-…
+5 Support … Yes        Yes     Yes           Dista…
+6 Neural N… Yes        Yes     Yes           Optim…
+7 k-Neares… Yes        Yes     Yes           Dista…
+8 AdaBoost  Yes        Yes     No            Tree-…
+9 Naive Ba… Yes        Yes     No            Norma…
+
+Fold-1 preprocessing audit:
+# A tibble: 6 × 2
+  metric                                      value
+  <chr>                                       <int>
+1 Original analysis-fold rows                  2483
+2 Processed analysis-fold rows after SMOTENC   3670
+3 Original assessment-fold rows                 621
+4 Processed assessment-fold rows                621
+5 Missing predictor values in processed anal…     0
+6 Missing predictor values in processed asse…     0
+
+Fold-1 SMOTENC class balance:
+# A tibble: 3 × 4
+  Dataset               No   Yes CVD_Prevalence_pct
+  <chr>              <int> <int>              <dbl>
+1 Analysis before S…  1835   648               26.1
+2 Analysis after SM…  1835  1835               50  
+3 Assessment after …   459   162               26.1

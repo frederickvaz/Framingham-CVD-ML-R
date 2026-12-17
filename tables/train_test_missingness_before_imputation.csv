@@ -1,0 +1,14 @@
+variable,train_missing_n,train_missing_pct,test_missing_n,test_missing_pct
+AGE,0,0,0,0
+SEX,0,0,0,0
+TOTCHOL,38,1.22,14,1.05
+SYSBP,0,0,0,0
+DIABP,0,0,0,0
+BMI,14,0.45,5,0.38
+HEARTRTE,1,0.03,0,0
+GLUCOSE,285,9.18,112,8.42
+CIGPDAY,26,0.84,6,0.45
+CURSMOKE,0,0,0,0
+DIABETES,0,0,0,0
+BPMEDS,41,1.32,20,1.5
+PREVHYP,0,0,0,0

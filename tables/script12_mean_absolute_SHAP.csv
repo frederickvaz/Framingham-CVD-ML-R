@@ -1,0 +1,27 @@
+Model,Predictor,Mean_Absolute_SHAP,Within_Model_Rank
+Logistic regression,Sex,0.4466846262949298,1
+Logistic regression,Age,0.39882934963426775,2
+Logistic regression,Current smoking,0.21055097856846358,3
+Logistic regression,Total cholesterol,0.1942818732655239,4
+Logistic regression,Diastolic BP,0.1606089207929989,5
+Logistic regression,Previous hypertension,0.15353795700587913,6
+Logistic regression,Heart rate,0.11860824445070106,7
+Logistic regression,BMI,0.10535356044202299,8
+Logistic regression,Systolic BP,0.09082307461210466,9
+Logistic regression,Diabetes,0.046340304628327056,10
+Logistic regression,Glucose,0.03302502734810177,11
+Logistic regression,BP medication,0.023762737125197914,12
+Logistic regression,Cigarettes/day,1.158607751176192e-4,13
+XGBoost,Sex,0.40135192320983215,1
+XGBoost,Age,0.3871959039200486,2
+XGBoost,Heart rate,0.25422359558327395,3
+XGBoost,Glucose,0.2269579311926443,4
+XGBoost,Systolic BP,0.22267996924657976,5
+XGBoost,Diastolic BP,0.1903629509067772,6
+XGBoost,Total cholesterol,0.18750647724854683,7
+XGBoost,Previous hypertension,0.16806340503289288,8
+XGBoost,Cigarettes/day,0.1677826778879179,9
+XGBoost,BMI,0.13178475839760956,10
+XGBoost,Diabetes,0.02623271723382903,11
+XGBoost,Current smoking,0.025884492551519263,12
+XGBoost,BP medication,0.01721726488442921,13

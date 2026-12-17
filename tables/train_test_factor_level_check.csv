@@ -1,0 +1,7 @@
+variable,overall_levels,training_levels,testing_levels
+SEX,Male | Female,Male | Female,Male | Female
+CURSMOKE,No | Yes,No | Yes,No | Yes
+DIABETES,No | Yes,No | Yes,No | Yes
+BPMEDS,No | Yes,No | Yes,No | Yes
+PREVHYP,No | Yes,No | Yes,No | Yes
+CVD,No | Yes,No | Yes,No | Yes

@@ -1,0 +1,3 @@
+Dataset,N,CVD_No,CVD_Yes,CVD_Prevalence_pct
+Complete-case training,2739,2020,719,26.250456370938295
+Complete-case independent testing,1188,868,320,26.936026936026934

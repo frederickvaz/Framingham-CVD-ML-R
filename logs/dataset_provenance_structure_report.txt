@@ -1,0 +1,93 @@
+FRAMINGHAM DATASET PROVENANCE AND STRUCTURE AUDIT
+================================================
+
+Source dataset:
+Kaggle - Framingham Heart Study
+https://www.kaggle.com/datasets/shreyjain601/framingham-heart-study
+
+File analysed: Framingham Dataset.csv
+
+Dataset dimensions:
+# A tibble: 2 × 2
+  metric            value
+  <chr>             <int>
+1 Number of rows    11627
+2 Number of columns    39
+
+Key variables:
+# A tibble: 5 × 2
+  variable present
+  <chr>    <lgl>  
+1 RANDID   TRUE   
+2 CVD      TRUE   
+3 TIMECVD  TRUE   
+4 TIME     TRUE   
+5 PERIOD   TRUE   
+
+Missingness:
+# A tibble: 39 × 3
+   variable missing_n missing_pct
+   <chr>        <int>       <dbl>
+ 1 HDLC          8600       74.0 
+ 2 LDLC          8601       74.0 
+ 3 GLUCOSE       1440       12.4 
+ 4 BPMEDS         593        5.1 
+ 5 TOTCHOL        409        3.52
+ 6 educ           295        2.54
+ 7 CIGPDAY         79        0.68
+ 8 BMI             52        0.45
+ 9 HEARTRTE         6        0.05
+10 RANDID           0        0   
+# ℹ 29 more rows
+# ℹ Use `print(n = ...)` to see more rows
+
+RANDID summary:
+# A tibble: 5 × 2
+  metric                                 value
+  <chr>                                  <int>
+1 Total rows                             11627
+2 Unique RANDID values                    4434
+3 Rows beyond first occurrence of RANDID  7193
+4 Participants with >1 record             3987
+5 Maximum records for one RANDID             3
+
+Records per participant:
+  n_records n_participants participant_pct
+1         1            447           10.08
+2         2            781           17.61
+3         3           3206           72.30
+
+Record-level CVD distribution:
+  CVD    n percent
+1   0 8728   75.07
+2   1 2899   24.93
+
+Participant-level ever-CVD distribution:
+# A tibble: 2 × 3
+  ever_cvd n_participants percent
+     <dbl>          <int>   <dbl>
+1        0           3277    73.9
+2        1           1157    26.1
+
+Variation in CVD status within participants:
+# A tibble: 1 × 2
+  n_cvd_values n_participants
+         <int>          <int>
+1            1           4434
+
+Time-variable summary:
+# A tibble: 3 × 7
+  variable     n missing_n   min median    mean
+  <chr>    <int>     <int> <int>  <int>   <dbl>
+1 TIME     11627         0     0   2156 1957.  
+2 TIMECVD  11627         0     0   8766 7166.  
+3 PERIOD   11627         0     1      2    1.90
+# ℹ 1 more variable: max <int>
+
+Preliminary leakage assessment:
+# A tibble: 3 × 2
+  question                                  finding
+  <chr>                                     <chr>  
+1 Does RANDID exist?                        Yes    
+2 Are multiple records present for some RA… Yes    
+3 Would a row-level random train/test spli… Potent…

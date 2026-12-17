@@ -1,0 +1,11 @@
+Model,Brier_Score,Calibration_Intercept,Calibration_Intercept_CI_Lower,Calibration_Intercept_CI_Upper,Calibration_Slope,Calibration_Slope_CI_Lower,Calibration_Slope_CI_Upper
+Logistic,0.198,-1.005,-1.138,-0.871,1,0.85,1.15
+AdaBoost,0.186,-0.788,-0.923,-0.652,0.885,0.751,1.018
+Stacked,0.164,0.04,-0.092,0.173,1.033,0.877,1.189
+SVM,0.197,-0.934,-1.068,-0.8,0.899,0.761,1.038
+RandomForest,0.181,-0.534,-0.667,-0.401,0.847,0.699,0.995
+NaiveBayes,0.214,-0.946,-1.114,-0.777,0.307,0.25,0.364
+XGBoost,0.185,-0.599,-0.735,-0.463,0.728,0.603,0.853
+NeuralNet,0.207,-0.972,-1.109,-0.835,0.697,0.577,0.817
+DecisionTree,0.222,-1.011,-1.14,-0.882,0.85,0.679,1.02
+kNN,0.254,-1.205,-1.369,-1.042,0.071,0.054,0.088

@@ -1,0 +1,10 @@
+Model,Imputation,SMOTENC,Normalization,Reason
+Logistic Regression,Yes,Yes,No,Scaling not required for predictive fitting; retains conventional coefficient interpretation
+Random Forest,Yes,Yes,No,Tree-based model; scale invariant
+Decision Tree,Yes,Yes,No,Tree-based model; scale invariant
+XGBoost,Yes,Yes,No,Tree-based boosting; normalization unnecessary
+Support Vector Machine,Yes,Yes,Yes,Distance/margin based and scale sensitive
+Neural Network,Yes,Yes,Yes,Optimization benefits from comparable predictor scales
+k-Nearest Neighbours,Yes,Yes,Yes,Distance based and strongly scale sensitive
+AdaBoost,Yes,Yes,No,Tree-based weak learners in current implementation
+Naive Bayes,Yes,Yes,No,Normalization not required for primary implementation

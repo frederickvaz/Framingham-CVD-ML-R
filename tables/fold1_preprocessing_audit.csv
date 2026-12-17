@@ -1,0 +1,7 @@
+metric,value
+Original analysis-fold rows,2483
+Processed analysis-fold rows after SMOTENC,3670
+Original assessment-fold rows,621
+Processed assessment-fold rows,621
+Missing predictor values in processed analysis data,0
+Missing predictor values in processed assessment data,0

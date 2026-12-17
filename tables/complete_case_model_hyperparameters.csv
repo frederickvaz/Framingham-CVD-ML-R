@@ -1,0 +1,27 @@
+Model,Parameter,Value
+Logistic Regression,Family,Binomial-logit
+Random Forest,ntree,500
+Random Forest,mtry,3
+Random Forest,nodesize,1
+Decision Tree,method,class
+Decision Tree,cp,0.01
+Decision Tree,minsplit,20
+Decision Tree,maxdepth,30
+XGBoost,objective,binary:logistic
+XGBoost,eval_metric,auc
+XGBoost,max_depth,4
+XGBoost,eta,0.1
+XGBoost,nrounds,150
+XGBoost,subsample,1
+XGBoost,colsample_bytree,1
+SVM,kernel,radial
+SVM,cost,1
+SVM,gamma,1 / number of encoded predictors
+Neural Network,hidden units,5
+Neural Network,decay,0.1
+Neural Network,maxit,200
+kNN,k,5
+AdaBoost,iter,100
+AdaBoost,nu,0.1
+AdaBoost,type,discrete
+Naive Bayes,laplace,0

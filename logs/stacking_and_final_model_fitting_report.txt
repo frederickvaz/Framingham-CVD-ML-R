@@ -1,0 +1,87 @@
+STACKING AND FINAL MODEL FITTING REPORT
+=======================================
+
+OOF participants used for meta-learner: 3104
+Independent test participants: 1330
+
+Stacking meta-learner:
+Binomial logistic regression using nine OOF base-model probabilities.
+
+Meta-learner coefficients:
+# A tibble: 10 × 7
+   Term  Estimate Std_Error z_value  p_value CI_Lower
+   <chr>    <dbl>     <dbl>   <dbl>    <dbl>    <dbl>
+ 1 (Int…   -3.18      0.166 -19.1   1.47e-81   -3.50 
+ 2 Logi…    4.12      0.581   7.09  1.34e-12    2.98 
+ 3 Rand…    0.788     0.586   1.35  1.78e- 1   -0.360
+ 4 Deci…    0.250     0.368   0.680 4.97e- 1   -0.471
+ 5 XGBo…    0.217     0.473   0.459 6.46e- 1   -0.710
+ 6 SVM     -1.40      0.510  -2.75  6.01e- 3   -2.40 
+ 7 Neur…    0.836     0.357   2.34  1.92e- 2    0.136
+ 8 kNN     -0.305     0.188  -1.62  1.04e- 1   -0.674
+ 9 AdaB…   -0.305     0.583  -0.523 6.01e- 1   -1.45 
+10 Naiv…    0.207     0.251   0.825 4.09e- 1   -0.285
+# ℹ 1 more variable: CI_Upper <dbl>
+
+Redundancy diagnostics:
+# A tibble: 2 × 2
+  Metric                                        Value
+  <chr>                                         <dbl>
+1 Maximum absolute pairwise probability corre…  0.917
+2 Meta-predictor design-matrix condition numb… 28.3  
+
+Final preprocessing audit:
+# A tibble: 10 × 2
+   Metric                                       Value
+   <chr>                                        <int>
+ 1 Original full-training participants           3104
+ 2 Training observations after SMOTENC - unsca…  4588
+ 3 Training observations after SMOTENC - scaled  4588
+ 4 Independent test participants                 1330
+ 5 Test observations after unscaled preprocess…  1330
+ 6 Test observations after scaled preprocessing  1330
+ 7 Missing predictors in processed unscaled tr…     0
+ 8 Missing predictors in processed unscaled te…     0
+ 9 Missing predictors in processed scaled trai…     0
+10 Missing predictors in processed scaled test      0
+
+Final training class balance:
+# A tibble: 3 × 5
+  Dataset           No   Yes Total CVD_Prevalence_pct
+  <chr>          <int> <int> <int>              <dbl>
+1 Original full…  2294   810  3104               26.1
+2 Training afte…  2294  2294  4588               50  
+3 Independent t…   983   347  1330               26.1
+
+Final test-prediction check:
+# A tibble: 7 × 2
+  Metric                           Value
+  <chr>                            <dbl>
+1 Independent test participants     1330
+2 Test probability rows             1330
+3 Unique RANDID values              1330
+4 Base models                          9
+5 Stacked models                       1
+6 Total probability columns           10
+7 Rows with complete probabilities  1330
+
+Test probability ranges:
+# A tibble: 10 × 5
+   Model            Min Median  Mean   Max
+   <chr>          <dbl>  <dbl> <dbl> <dbl>
+ 1 Logistic     0.0555   0.437 0.446 0.963
+ 2 RandomForest 0.004    0.334 0.356 0.842
+ 3 DecisionTree 0.267    0.346 0.461 0.660
+ 4 XGBoost      0.00155  0.341 0.362 0.945
+ 5 SVM          0.0746   0.380 0.429 0.876
+ 6 NeuralNet    0.0152   0.420 0.428 0.940
+ 7 kNN          0        0.4   0.408 1    
+ 8 AdaBoost     0.0568   0.361 0.398 0.912
+ 9 NaiveBayes   0.00447  0.231 0.368 1    
+10 Stacked      0.0403   0.208 0.254 0.751
+
+IMPORTANT:
+No test-set performance metrics were calculated.
+No threshold optimization was performed.
+No calibration model was fitted.
+The independent test outcome has not been used  for any modelling decision in this script.

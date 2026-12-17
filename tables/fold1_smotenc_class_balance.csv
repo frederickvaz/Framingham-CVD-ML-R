@@ -1,0 +1,4 @@
+Dataset,No,Yes,CVD_Prevalence_pct
+Analysis before SMOTENC,1835,648,26.1
+Analysis after SMOTENC,1835,1835,50
+Assessment after bake,459,162,26.09

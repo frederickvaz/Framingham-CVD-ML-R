@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived Zenodo release and the associated article."
+title: "Revisiting the Framingham Heart Study: R code for an end-to-end machine learning pipeline for cardiovascular disease prediction"
+type: software
+authors:
+  - family-names: "Vaz"
+    given-names: "Frederick"
+    affiliation: "Department of Community Medicine, Goa Medical College, Goa, India"
+version: "1.0.0"
+license: MIT
+keywords:
+  - cardiovascular disease
+  - Framingham Heart Study
+  - machine learning
+  - R
+  - stacking
+  - calibration
+  - threshold analysis
+  - SHAP
+  - reproducible research

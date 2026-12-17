@@ -1,0 +1,11 @@
+Metric,Value
+Independent test N,1330
+Independent test CVD events,347
+Logistic ROC-AUC,0.758857
+Stacked ROC-AUC,0.750027
+Logistic minus Stacked AUC,0.008830
+Paired DeLong P value: Logistic vs Stacked,0.00437131
+Logistic vs Stacked statistically significant at 0.05,Yes
+Logistic-vs-other comparisons significant after Holm correction,8
+Fixed classification threshold,0.50
+Bootstrap repetitions for F1/MCC CI,2000

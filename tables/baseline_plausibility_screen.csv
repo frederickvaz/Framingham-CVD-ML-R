@@ -1,0 +1,11 @@
+variable,lower_limit,upper_limit,below_lower_n,above_upper_n,total_flagged_n
+AGE,18,100,0,0,0
+TOTCHOL,50,700,0,0,0
+HDLC,5,200,0,0,0
+LDLC,5,500,0,0,0
+SYSBP,60,300,0,0,0
+DIABP,30,180,0,0,0
+BMI,10,80,0,0,0
+HEARTRTE,25,220,0,0,0
+GLUCOSE,30,600,0,0,0
+CIGPDAY,0,100,0,0,0

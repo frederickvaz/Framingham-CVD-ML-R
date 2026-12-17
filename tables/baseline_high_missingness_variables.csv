@@ -1,0 +1,3 @@
+variable,missing_n,missing_pct,missingness_category
+HDLC,4434,100,>=50%
+LDLC,4434,100,>=50%

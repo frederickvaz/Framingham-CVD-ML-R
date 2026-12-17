@@ -1,0 +1,3 @@
+variable,observed_n,missing_n,missing_pct,mean,sd,median,min,max
+HDLC,0,4434,100,NA,NA,NA,Inf,-Inf
+LDLC,0,4434,100,NA,NA,NA,Inf,-Inf

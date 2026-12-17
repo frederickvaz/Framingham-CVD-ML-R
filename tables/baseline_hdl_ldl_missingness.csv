@@ -1,0 +1,3 @@
+variable,class,unique_values,missing_n,missing_pct
+HDLC,integer,0,4434,100
+LDLC,integer,0,4434,100
