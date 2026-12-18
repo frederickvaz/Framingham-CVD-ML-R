@@ -6,7 +6,7 @@ authors:
   - family-names: "Vaz"
     given-names: "Frederick"
     affiliation: "Department of Community Medicine, Goa Medical College, Goa, India"
-version: "1.0.0"
+version: "1.0.2"
 license: MIT
 keywords:
   - cardiovascular disease
