@@ -114,9 +114,18 @@ The **R code in this repository** is released under the MIT License; see `LICENS
 
 The included Framingham dataset is a secondary Kaggle redistribution listed under **CC0: Public Domain**. The MIT licence applies to the software/code authored for this project and does not replace the dataset's CC0 status or the rights associated with the original Framingham Heart Study.
 
-## Citation
 
-Please cite the archived Zenodo release of this software and, once available, the associated manuscript. Citation metadata are provided in `CITATION.cff`.
+## Citation and archival
+
+This repository is permanently archived on Zenodo.
+
+- Manuscript reproducibility release (v1.0.2):
+  https://doi.org/10.5281/zenodo.25367360
+- All versions (concept DOI):
+  https://doi.org/10.5281/zenodo.25367359
+
+For reproducibility of the analyses reported in the associated
+manuscript, please cite the version-specific DOI.
 
 ## Author
 
