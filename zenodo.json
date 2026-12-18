@@ -1,0 +1,25 @@
+{
+  "title": "Revisiting the Framingham Heart Study: R code for an end-to-end machine learning pipeline for cardiovascular disease prediction",
+  "description": "Reproducible R-based machine learning pipeline accompanying the Framingham cardiovascular disease prediction study. Includes analytical scripts, analytical datasets, model evaluation, calibration, threshold analysis, sensitivity analyses, SHAP-based interpretation, publication-ready tables and figures, and reproducibility documentation.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Vaz, Frederick",
+      "affiliation": "Department of Community Medicine, Goa Medical College, Goa, India"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "cardiovascular disease",
+    "Framingham Heart Study",
+    "machine learning",
+    "R",
+    "stacking",
+    "calibration",
+    "threshold analysis",
+    "SHAP",
+    "reproducible research"
+  ]
+}
