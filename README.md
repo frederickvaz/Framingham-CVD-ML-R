@@ -1,4 +1,5 @@
 # Revisiting the Framingham Heart Study: R code for an end-to-end machine learning pipeline for cardiovascular disease prediction
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25367359.svg)](https://doi.org/10.5281/zenodo.25367359)
 
 ## Overview
 
